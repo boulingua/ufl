@@ -37,7 +37,7 @@ Arbeite zunächst allein. Du brauchst dieses Blatt und Platz für deine Antworte
 ## Lesetext
 
 {{< tl block >}}
-Швидкий автобус прибуває до театру о сьомій, але потребує попереднього бронювання. Місцький автобус прибуває о сьомій п’ятнадцятій і приймає оплату готівкою. Двері закриваються о сьомій двадцятій. У нашій групі є готівка, але бронювання ще не зроблено.
+Швидкий автобус прибуває до театру о сьомій, але потребує попереднього бронювання. Міський автобус прибуває о сьомій п’ятнадцять. У ньому можна заплатити готівкою. Двері театру зачиняють о сьомій двадцять. У нашій групі є готівка, але бронювання ще не зроблено.
 {{< /tl >}}
 
 ## Aufgabe 1 · Informationen sichern
@@ -77,7 +77,7 @@ Vergleiche jede Antwort mit der zugehörigen Aufgabenstellung. Prüfe besonders 
 2. Je ein Punkt für eine präzise beantwortbare Frage, die zutreffende Antwort und eine thematisch passende offene Frage. Als Bezug für die erste Frage eignet sich etwa der folgende Ausschnitt.
 
 {{< tl block >}}
-Швидкий автобус прибуває до театру о сьомій, але потребує попереднього бронювання. Місцький автобус прибуває о сьомій п’ятнадцятій і приймає оплату готівкою. Двері закриваються о сьомій двадцятій. У нашій групі є готівка, але бронювання ще не зроблено.
+Швидкий автобус прибуває до театру о сьомій, але потребує попереднього бронювання. Міський автобус прибуває о сьомій п’ятнадцять. У ньому можна заплатити готівкою. Двері театру зачиняють о сьомій двадцять. У нашій групі є готівка, але бронювання ще не зроблено.
 {{< /tl >}}
 
 3. Vergib je einen Punkt für die Umsetzung des Auftrags, einen korrekten Textbezug, die nachvollziehbare Reihenfolge und verständliche Formulierungen. Akzeptiere gleichwertige Lösungen. Ein bloßes Abschreiben erfüllt den Auftrag nicht. Bewerte denselben Fehler nur einmal.
